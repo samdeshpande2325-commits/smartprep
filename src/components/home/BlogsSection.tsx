@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { useState, useEffect } from "react";
 import { getAllBlogs } from "@/hooks/lib/blogUtils";
 import { Blog } from "@/types/blog";
+import { useAuth } from "@/contexts/AuthContext";
 
 const blogArticles: Record<number, { title: string; content: string; author: string }> = {
 	1: {
@@ -28,15 +29,27 @@ const blogArticles: Record<number, { title: string; content: string; author: str
 };
 
 export const BlogsSection = () => {
+	const { user } = useAuth();
 	const [openBlogId, setOpenBlogId] = useState<number | null>(null);
 	const [blogs, setBlogs] = useState<Blog[]>([]);
 
 	// Load blogs on mount
 	useEffect(() => {
 		const allBlogs = getAllBlogs();
+		
+		// Filter blogs if exam is selected
+		const filteredBlogs = user?.selectedExam
+			? allBlogs.filter(blog => 
+					blog.category.toLowerCase().includes(user.selectedExam!.toLowerCase()) ||
+					blog.title.toLowerCase().includes(user.selectedExam!.toLowerCase())
+				)
+			: allBlogs;
+
+		const displayBlogs = filteredBlogs.length > 0 ? filteredBlogs : allBlogs;
+		
 		// Show only first 3 blogs on home page
-		setBlogs(allBlogs.slice(0, 3));
-	}, []);
+		setBlogs(displayBlogs.slice(0, 3));
+	}, [user?.selectedExam]);
 
 	if (openBlogId) {
 		const selectedBlog = blogs.find(blog => blog.id === openBlogId);
@@ -78,10 +91,12 @@ export const BlogsSection = () => {
 							Knowledge Hub
 						</Badge>
 						<h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-							Expert Insights & Tips
+							{user?.selectedExam ? `${user.selectedExam.toUpperCase()} Insights & Tips` : "Expert Insights & Tips"}
 						</h2>
 						<p className="text-muted-foreground">
-							Learn from expert educators and successful students.
+							{user?.selectedExam 
+								? `Expert advice and success stories tailored for your ${user.selectedExam.toUpperCase()} preparation.`
+								: "Learn from expert educators and successful students."}
 						</p>
 					</div>
 				</div>

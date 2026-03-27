@@ -26,6 +26,9 @@ export interface CreateBlogFormData {
 
 export const BLOG_CATEGORIES = [
   "Study Tips",
+  "PGCET",
+  "JEE",
+  "NEET",
   "GATE",
   "Wellness",
   "Technology",

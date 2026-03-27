@@ -9,33 +9,33 @@ import { Blog } from "@/types/blog";
 // Dummy full content for each blog article
 const blogArticles: Record<number, { title: string; content: string; author: string }> = {
 	1: {
-		title: "10 Effective Study Techniques for Competitive Exams",
+		title: "Mastering PGCET Karnataka 2026: Strategy Guide",
 		content:
-			"Here is a detailed article about 10 effective study techniques. Use spaced repetition, active recall, and practice tests to maximize your retention. Stay organized and take regular breaks for best results. Understanding your learning style is crucial for selecting the right techniques. Create a study environment that minimizes distractions and enhances focus. Combine multiple techniques for better results and long-term retention. Track your progress regularly to identify areas needing improvement. Remember that consistency matters more than intensive cramming sessions.",
-		author: "Dr. Sarah Johnson",
+			"Karnataka PGCET 2026 is around the corner. Focusing on fundamentals and previous year question papers is the key. For MBA candidates, proficiency in Proficiency in English, General Knowledge, Reasoning and General Intelligence, and Quantitative Analysis is essential. MCA aspirants should focus on Mathematics, Logical Reasoning, and Computer Awareness. Consistency in practice and regular mock tests conducted by KEA style platforms like Smart Prep will give you the edge. Start your preparation early to cover the vast syllabus comprehensively. Analyze your mock test results to identify and strengthen weak areas. Develop a balanced study plan that gives equal weight to all sections. Stay updated with the latest KEA notifications through official channels. Remember that speed and accuracy are equally important in this competitive exam.",
+		author: "Editorial Team",
 	},
 	2: {
-		title: "Time Management Strategies for GATE Preparation",
+		title: "Final Countdown for JEE Main 2026 April Session",
 		content:
-			"This article covers time management tips for GATE. Prioritize topics, set realistic goals, and use a planner. Regular revision and mock tests are key to success. Break down your syllabus into manageable weekly targets to avoid overwhelming yourself. Allocate more time to challenging subjects while maintaining touch with easier topics. Use time-blocking techniques to dedicate specific hours to different subjects. Analyze your mock test performance to optimize your study schedule accordingly. Leave buffer time for unexpected challenges and additional revision needs. Balance preparation with adequate rest to maintain peak cognitive performance.",
+			"As the registration for JEE Main 2024 Session 2 closes, it's time to shift to revision mode. Focus on high-weightage topics in Physics, Chemistry, and Mathematics. Daily mock tests and analysis should be your primary activity now. Ensure that you have a deep understanding of core concepts rather than just memorizing formulas. Practice solving problems under timed conditions to improve your speed and accuracy. Review all your previous mistakes from mock tests to avoid repeating them in the actual exam. Maintain a healthy lifestyle with adequate sleep and nutritious food for optimal mental performance. Stay positive and believe in your preparation to manage exam-day stress effectively. Focus on quick revision notes for last-minute review of important concepts. Remember that every mark counts in this highly competitive exam.",
 		author: "Prof. Rajesh Kumar",
 	},
 	3: {
-		title: "Mental Health During Exam Preparation",
+		title: "Mental Preparation for NEET UG 2026",
 		content:
-			"Maintaining mental health is crucial. Practice mindfulness, take breaks, and seek support when needed. Balance your studies with relaxation and hobbies. Recognize early signs of burnout such as fatigue, irritability, and declining motivation. Establish a support network of friends, family, and peers who understand your journey. Exercise regularly to release endorphins and reduce stress hormones naturally. Get adequate sleep as it's essential for memory consolidation and cognitive function. Don't hesitate to consult mental health professionals if anxiety becomes overwhelming. Remember that your well-being is more important than any exam result.",
+			"NEET UG 2026 is one of the most stressful exams. Prioritizing mental well-being alongside rigorous study schedules is crucial. Practice mindfulness, take breaks, and reach out for support if needed to manage pressure. Recognize early signs of burnout and address them proactively to maintain consistent preparation quality. Establish a supportive study environment that minimizes distractions and enhances focus. Engage in light physical activities to reduce stress levels and improve overall cognitive function. Maintain regular sleep patterns to ensure your brain is well-rested for optimal information retention. Focus on positive visualization techniques to build confidence and reduce exam-day anxiety. Connect with peers who share similar goals to provide mutual encouragement and support. Remember that a calm mind is essential for performing your best in high-pressure situations.",
 		author: "Dr. Priya Sharma",
 	},
 	4: {
-		title: "Latest EdTech Innovations in 2025",
+		title: "Latest EdTech Innovations in 2026",
 		content:
-			"Explore how technology is transforming education and exam prep. From AI tutors to adaptive learning platforms, technology is making learning more personalized and effective. Virtual reality classrooms are creating immersive learning experiences for complex concepts. Gamification elements are increasing student engagement and making learning more enjoyable. Data analytics help educators identify student weaknesses and customize interventions accordingly. Blockchain technology is being used to verify credentials and create portable learning records. Mobile learning apps enable students to study anytime, anywhere at their convenience. The integration of IoT devices is creating smart classrooms with enhanced interactive capabilities.",
+			"Explore how technology is transforming learning and exam prep in 2026. From AI tutors to adaptive learning platforms, technology is making learning more personalized and effective. Virtual reality classrooms are creating immersive learning experiences for complex concepts. Gamification elements are increasing student engagement and making learning more enjoyable. Data analytics help educators identify student weaknesses and customize interventions accordingly. Blockchain technology is being used to verify credentials and create portable learning records. Mobile learning apps enable students to study anytime, anywhere at their convenience. The integration of IoT devices is creating smart classrooms with enhanced interactive capabilities.",
 		author: "Amit Verma",
 	},
 	5: {
-		title: "From Failure to GATE Topper: The Story of Neha Singh",
+		title: "Success Story: How Arnav Cracked Karnataka PGCET 2025",
 		content:
-			"After facing setbacks in two attempts, Neha's journey to becoming a GATE topper is truly inspiring. She restructured her approach, focused on fundamentals, and maintained consistency in her preparation. Her story teaches us that failure is not the end, but a stepping stone to success. Neha analyzed her previous mistakes and identified knowledge gaps systematically. She joined a study group which provided motivation and accountability throughout her journey. Regular self-assessment through mock tests helped her track improvement and build confidence. She developed a positive mindset by celebrating small wins and learning from setbacks. Her dedication to understanding concepts deeply rather than rote memorization paid off. Neha's transformation shows that perseverance and smart work can overcome initial failures.",
+			"Arnav's story is a testament to the power of consistent preparation. Despite working 9 to 5, he managed to secure a top rank in PGCET 2025 by dedicating 3 hours every night and using weekend bootcamps. He focused on high-weightage topics and used adaptive learning platforms like Smart Prep to optimize his study time. His strategy of focusing on conceptual clarity rather than rote learning proved effective. He meticulously analyzed previous years' question patterns to identify frequently asked topics. Regular practice of logical reasoning and quantitative aptitude improved his speed significantly. He joined online communities to discuss complex problems and gain new perspectives. Arnav emphasized the importance of maintaining mental resilience throughout the demanding preparation phase. His achievement demonstrates that with discipline and the right resources, anybody can succeed in competitive exams.",
 		author: "Editorial Team",
 	},
 	6: {
@@ -45,9 +45,9 @@ const blogArticles: Record<number, { title: string; content: string; author: str
 		author: "Ritika Patel",
 	},
 	7: {
-		title: "GATE 2025 Syllabus Simplified: Key Changes & Topics to Focus",
+		title: "GATE 2026/27 Syllabus: Preparing for the Next Cycle",
 		content:
-			"A comprehensive analysis of the GATE 2025 syllabus changes. We break down the high-weightage topics, highlight new additions, and provide strategic advice for preparation. Special focus on updated sections and recommended study resources. New emphasis on application-based questions requires deeper conceptual understanding rather than memorization. Data structures and algorithms now carry increased weightage in computer science papers. Environmental engineering topics have been updated to reflect current sustainability challenges. Machine learning fundamentals have been added to several engineering streams. The exam pattern now includes more multi-select questions testing comprehensive knowledge. Updated reference materials and standard textbooks are recommended for thorough coverage.",
+			"Analyzing the projected syllabus for GATE 2026. Early birds get the advantage in exams as tough as GATE. We look at core engineering subjects that remain constant and new elective trends. Begin by building a solid foundation in mathematics and general aptitude, which are common across all streams. Focus on understanding fundamental principles deeply before moving on to advanced applications. Regularly solve previous years' papers to get familiar with the exam format and difficulty level. Stay updated with any official KEA or IIT announcements regarding syllabus modifications. Join professional forums to stay informed about the latest trends and resources. Consistent daily study rather than sporadic intensive sessions will lead to better retention. Plan your preparation in phases with dedicated time for learning, practice, and extensive revision.",
 		author: "Prof. Manish Tiwari",
 	},
 	8: {
@@ -57,9 +57,9 @@ const blogArticles: Record<number, { title: string; content: string; author: str
 		author: "Dr. Aisha Khan",
 	},
 	9: {
-		title: "AI in Education: How Smart Systems Personalize Learning",
+		title: "AI in Learning: How Smart Systems Personalize Preparation",
 		content:
-			"An in-depth look at how AI is revolutionizing education. From adaptive learning algorithms to intelligent tutoring systems, explore how technology is creating personalized learning experiences. Real-world examples and future trends in educational technology. AI-powered assessment tools provide instant feedback and identify learning gaps accurately. Natural language processing enables conversational interfaces for doubt resolution anytime. Predictive analytics help forecast student performance and suggest intervention strategies early. Personalized content recommendations ensure students focus on relevant materials for their level. Automated grading systems free up educators to focus on mentoring and guidance. Ethical considerations around data privacy and algorithmic bias remain important challenges.",
+			"An in-depth look at how AI is revolutionizing preparation. From adaptive learning algorithms to intelligent tutoring systems, explore how technology is creating personalized learning experiences. Real-world examples and future trends in educational technology. AI-powered assessment tools provide instant feedback and identify learning gaps accurately. Natural language processing enables conversational interfaces for doubt resolution anytime. Predictive analytics help forecast student performance and suggest intervention strategies early. Personalized content recommendations ensure students focus on relevant materials for their level. Automated grading systems free up educators to focus on mentoring and guidance. Ethical considerations around data privacy and algorithmic bias remain important challenges.",
 		author: "Rahul Mehta",
 	},
 	10: {

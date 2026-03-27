@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { upscData } from "@/data/sampleData";
+import { ResourceList } from "@/components/resources/ResourceList";
 
 const Upsc = () => {
   const [activeTab, setActiveTab] = useState("study-material");
@@ -48,59 +49,14 @@ const Upsc = () => {
           <TabsContent value="study-material">
             <div className="space-y-6">
               <h2 className="text-2xl font-bold">UPSC Study Materials</h2>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {upscData.studyMaterial.map((material) => (
-                  <Card key={material.id} className="hover:shadow-medium transition-all">
-                    <CardContent className="p-6">
-                      <h3 className="text-xl font-semibold mb-2">{material.title}</h3>
-                      <p className="text-muted-foreground mb-4">{material.description}</p>
-                      <div className="flex items-center justify-between text-sm mb-4">
-                        <Badge variant="secondary">{material.type}</Badge>
-                        <span className="text-muted-foreground">{material.lessons} lessons</span>
-                      </div>
-                      <Button className="w-full" asChild>
-                        <a href={material.downloadUrl} target="_blank" rel="noopener noreferrer">
-                          Download
-                        </a>
-                      </Button>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
+              <ResourceList category="UPSC" type="pdf" />
             </div>
           </TabsContent>
 
           <TabsContent value="papers">
             <div className="space-y-6">
               <h2 className="text-2xl font-bold">UPSC Previous Year Papers</h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                {upscData.previousPapers.map((paper) => (
-                  <Card key={paper.id}>
-                    <CardContent className="p-6">
-                      <h3 className="text-xl font-semibold mb-4">{paper.title}</h3>
-                      <div className="space-y-2 mb-4">
-                        <div className="flex justify-between">
-                          <span className="text-muted-foreground">Questions:</span>
-                          <span className="font-medium">{paper.questions}</span>
-                        </div>
-                        <div className="flex justify-between">
-                          <span className="text-muted-foreground">Total Marks:</span>
-                          <span className="font-medium">{paper.marks}</span>
-                        </div>
-                        <div className="flex justify-between">
-                          <span className="text-muted-foreground">Duration:</span>
-                          <span className="font-medium">{paper.duration}</span>
-                        </div>
-                      </div>
-                      <Button variant="outline" className="w-full" asChild>
-                        <a href={paper.downloadUrl} target="_blank" rel="noopener noreferrer">
-                          Download Paper
-                        </a>
-                      </Button>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
+              <ResourceList category="UPSC" topic="Economics" />
             </div>
           </TabsContent>
 

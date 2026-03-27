@@ -34,6 +34,9 @@ const TeacherPlagiarismPage = () => {
   const [showVisualization, setShowVisualization] = useState(false);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [thresholdValue, setThresholdValue] = useState<number>(80);
+  const [selectedChannel, setSelectedChannel] = useState<string>('All');
+
+  const EXAM_CHANNELS = ['All', 'General', 'JEE', 'NEET', 'GATE', 'CAT', 'UPSC', 'PGCET'];
 
   useEffect(() => {
     loadAssignments();
@@ -373,14 +376,30 @@ const TeacherPlagiarismPage = () => {
       <div className="mb-8 flex justify-between items-start">
         <div>
           <div className="flex items-center gap-3 mb-4">
-            <Badge variant="outline">Teacher Dashboard</Badge>
+            <Badge variant="outline">Admin Dashboard</Badge>
           </div>
-          <h1 className="text-4xl font-bold mb-2">Plagiarism Detection System</h1>
+          <h1 className="text-4xl font-bold mb-2">Channel Management</h1>
           <p className="text-muted-foreground text-lg">
-            Create assignments and analyze submissions for plagiarism
+            Create assignments and manage student activities across channels
           </p>
         </div>
         <CreateAssignmentDialog onAssignmentCreated={loadAssignments} />
+      </div>
+
+      {/* Channel Filter for Admin */}
+      <div className="flex items-center gap-2 mb-8 overflow-x-auto pb-2">
+        <span className="text-sm font-medium text-muted-foreground mr-2">Filter by Channel:</span>
+        {EXAM_CHANNELS.map(channel => (
+          <Button
+            key={channel}
+            variant={selectedChannel === channel ? "default" : "outline"}
+            size="sm"
+            onClick={() => setSelectedChannel(channel)}
+            className="rounded-full"
+          >
+            {channel}
+          </Button>
+        ))}
       </div>
 
       {loadError === 'firebase-permissions' && (
@@ -430,7 +449,9 @@ match /plagiarism_analyses/{analysisId} {
         </Card>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {assignments.map((assignment) => (
+          {assignments
+            .filter(a => selectedChannel === 'All' || a.examCategory === selectedChannel)
+            .map((assignment) => (
             <AssignmentCard
               key={assignment.id}
               assignment={assignment}

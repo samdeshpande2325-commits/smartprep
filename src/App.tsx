@@ -27,6 +27,9 @@ import Blogs from "./pages/Blogs";
 import CreateBlog from "./pages/CreateBlog";
 import Auth from "./pages/Auth";
 import ProgressPage from "./pages/ProgressPage";
+import MCQGenerator from "./pages/MCQGenerator";
+import Pgcet from "./pages/Pgcet";
+import Kcet from "./pages/Kcet";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -63,11 +66,14 @@ const App = () => (
                     <Route path="/neet/quiz" element={<NeetQuiz />} />
                     <Route path="/upsc" element={<Upsc />} />
                     <Route path="/upsc/quiz" element={<UpscQuiz />} />
+                    <Route path="/pgcet" element={<Pgcet />} />
+                    <Route path="/kcet" element={<Kcet />} />
                     <Route path="/plagiarism" element={<PlagiarismPage />} />
                     <Route path="/blogs" element={<Blogs />} />
                     <Route path="/create-blog" element={<CreateBlog />} />
                     <Route path="/auth" element={<Auth />} />
                     <Route path="/progress" element={<ProgressPage />} />
+                    <Route path="/mcq-generator" element={<MCQGenerator />} />
                     {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
                     <Route path="*" element={<NotFound />} />
                   </Routes>

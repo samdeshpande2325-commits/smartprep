@@ -5,9 +5,11 @@ import { Badge } from "@/components/ui/badge";
 import { useState, useEffect } from "react";
 import { fetchAllExamNews, type NewsItem } from "@/services/newsService";
 import { toast } from "sonner";
+import { useAuth } from "@/contexts/AuthContext";
 
 
 export const NewsSection = () => {
+  const { user } = useAuth();
   const [newsData, setNewsData] = useState<NewsItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -99,17 +101,32 @@ export const NewsSection = () => {
     );
   }
 
-  // Default: News cards grid
+  // Filter news based on selected exam
+  const filteredNews = user?.selectedExam 
+    ? newsData.filter(item => 
+        item.category.toLowerCase().includes(user.selectedExam!.toLowerCase()) ||
+        item.title.toLowerCase().includes(user.selectedExam!.toLowerCase())
+      )
+    : newsData;
+
+  const displayNews = filteredNews.length > 0 ? filteredNews : newsData;
+
   return (
     <section className="py-20 px-4 sm:px-6 lg:px-8 bg-accent/30">
       <div className="max-w-7xl mx-auto">
         <div className="flex justify-between items-center mb-12">
           <div>
-            <Badge variant="outline" className="mb-4">Latest Updates</Badge>
+            <Badge variant="outline" className="mb-4">
+              {user?.selectedExam ? `${user.selectedExam.toUpperCase()} Updates` : "Latest Updates"}
+            </Badge>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Educational News
+              Exam Preparation News
             </h2>
-            <p className="text-muted-foreground">Latest updates and notifications for JEE, NEET, GATE, CAT, and UPSC exams.</p>
+            <p className="text-muted-foreground">
+              {user?.selectedExam 
+                ? `Latest updates and notifications specifically for your ${user.selectedExam.toUpperCase()} preparation.`
+                : "Latest updates and notifications for JEE, NEET, GATE, CAT, UPSC, and PGCET exams."}
+            </p>
           </div>
           <div className="flex gap-2">
             <Button variant="outline" size="icon" onClick={handleRefresh} disabled={loading}>
@@ -142,8 +159,8 @@ export const NewsSection = () => {
           </div>
         ) : (
           <div className="grid md:grid-cols-3 gap-8">
-            {newsData.slice(0, 3).map((news) => (
-              <Card key={news.id} className="overflow-hidden border-0 shadow-soft hover:shadow-medium transition-all duration-300">
+            {displayNews.slice(0, 3).map((news) => (
+              <Card key={news.id} className="overflow-hidden border-0 shadow-strong hover:shadow-strong transition-all duration-300">
                 <div className="aspect-video overflow-hidden">
                   <img 
                     src={news.image} 

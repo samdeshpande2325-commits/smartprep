@@ -12,6 +12,7 @@ export interface Assignment {
   dueDate: string;
   maxScore: number;
   instructions: string;
+  examCategory?: string;
   attachments?: string[]; // URLs or base64
   allowedFileTypes?: string[];
   codeLanguage?: string; // for code assignments
@@ -72,6 +73,7 @@ export interface MatchedSegment {
 }
 
 export interface PlagiarismAnalysis {
+  id?: string;
   assignmentId: string;
   analyzedAt: string;
   totalSubmissions: number;

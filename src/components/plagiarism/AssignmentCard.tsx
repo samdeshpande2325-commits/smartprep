@@ -84,10 +84,15 @@ export const AssignmentCard = ({
         <Badge variant="outline">
           Max Score: {assignment.maxScore}
         </Badge>
+        {assignment.examCategory && (
+          <Badge className="bg-primary/20 text-primary border-primary/20">
+            {assignment.examCategory}
+          </Badge>
+        )}
       </div>
 
       <Button onClick={onView} className="w-full">
-        {isTeacher ? 'View Submissions' : 'View Assignment'}
+        {isTeacher ? 'Manage Submissions' : 'Attempt Assignment'}
       </Button>
     </Card>
   );

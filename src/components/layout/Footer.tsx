@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Facebook, Twitter, Instagram, Linkedin, Mail } from "lucide-react";
+import { Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
 
 export const Footer = () => {
   return (
@@ -8,28 +8,23 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand Section */}
           <div className="col-span-1">
-            <h3 className="text-xl font-bold text-foreground mb-4">Smart Education</h3>
+            <h3 className="text-xl font-bold text-foreground mb-4">Smart Preparation</h3>
             <p className="text-muted-foreground text-sm mb-4">
               Your one-stop destination for competitive exam preparation.
             </p>
             <div className="flex gap-3">
-              <a href="#" className="w-8 h-8 bg-accent rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+              <div className="w-8 h-8 bg-accent rounded-full flex items-center justify-center text-muted-foreground">
                 <Facebook className="w-4 h-4" />
-              </a>
-              <a href="#" className="w-8 h-8 bg-accent rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+              </div>
+              <div className="w-8 h-8 bg-accent rounded-full flex items-center justify-center text-muted-foreground">
                 <Twitter className="w-4 h-4" />
-              </a>
-              <a href="#" className="w-8 h-8 bg-accent rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+              </div>
+              <div className="w-8 h-8 bg-accent rounded-full flex items-center justify-center text-muted-foreground">
                 <Instagram className="w-4 h-4" />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/avinash-umrao-5184182b9/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-8 h-8 bg-accent rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
-              >
+              </div>
+              <div className="w-8 h-8 bg-accent rounded-full flex items-center justify-center text-muted-foreground">
                 <Linkedin className="w-4 h-4" />
-              </a>
+              </div>
             </div>
           </div>
 
@@ -52,26 +47,20 @@ export const Footer = () => {
               <li><Link to="/exam-prep" className="text-muted-foreground hover:text-primary transition-colors">CAT</Link></li>
               <li><Link to="/exam-prep" className="text-muted-foreground hover:text-primary transition-colors">NEET</Link></li>
               <li><Link to="/exam-prep" className="text-muted-foreground hover:text-primary transition-colors">UPSC</Link></li>
+              <li><Link to="/exam-prep" className="text-muted-foreground hover:text-primary transition-colors">PGCET Karnataka</Link></li>
             </ul>
           </div>
-
-          {/* Contact */}
+          {/* Contact Us */}
           <div>
             <h4 className="font-semibold text-foreground mb-4">Contact Us</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li className="flex items-center gap-2">
-                <Mail className="w-4 h-4" />
-                support@smartedu.com
-              </li>
-              <li>Jaypee Institute of Information Technology</li>
-              <li>Sector-62, Noida, India - 201309</li>
-              <li>+91 8630029486</li>
+              <li>smartprep@gmail.com</li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Smart Education. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Smart Preparation. All rights reserved.</p>
         </div>
       </div>
     </footer>

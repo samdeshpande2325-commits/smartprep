@@ -18,12 +18,13 @@ interface User {
   email: string;
   role: 'teacher' | 'student';
   isTeacher: boolean;
+  selectedExam?: string;
 }
 
 interface AuthContextType {
   user: User | null;
   login: (email: string, password: string) => Promise<boolean>;
-  signup: (name: string, email: string, password: string) => Promise<boolean>;
+  signup: (name: string, email: string, password: string, selectedExam?: string) => Promise<boolean>;
   logout: () => Promise<void>;
   isAuthenticated: boolean;
   isTeacher: boolean;
@@ -45,6 +46,8 @@ const authorizedTeachers = [
   { name: "Dr. Amit Patel", email: "amit.patel@edusmart.edu" },
   { name: "Ms. Sneha Gupta", email: "sneha.gupta@edusmart.edu" },
   { name: "Mr. Vikram Singh", email: "vikram.singh@edusmart.edu" },
+  { name: "Admin", email: "admin@smartprep.com" },
+  { name: "Developer", email: "developer@smartprep.com" },
 ];
 
 // Check if email belongs to an authorized teacher
@@ -66,16 +69,20 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
         const userEmail = firebaseUser.email || "";
         const isTeacher = isAuthorizedTeacher(userEmail);
         
+        // Initialize user profile variables
+        let profile: any = null;
+        let localProgress: any = null;
+        
         // Initialize user profile in Firebase if doesn't exist
         try {
-          await initializeUserProfile(
+          profile = await initializeUserProfile(
             firebaseUser.uid,
             userEmail,
             firebaseUser.displayName || firebaseUser.email || "User"
           );
           
           // Initialize/update user progress in localStorage
-          const localProgress = initializeUserProgress(
+          localProgress = initializeUserProgress(
             firebaseUser.uid,
             firebaseUser.displayName || firebaseUser.email || "User",
             userEmail
@@ -93,6 +100,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
           email: userEmail,
           role: isTeacher ? 'teacher' : 'student',
           isTeacher: isTeacher,
+          selectedExam: profile?.selectedExam || localProgress?.selectedExam || "",
         });
       } else {
         setUser(null);
@@ -110,19 +118,34 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       return true;
     } catch (error) {
       console.error("Login error:", error);
-      return false;
+      throw error;
     }
   };
 
   // ✅ Firebase signup
-  const signup = async (name: string, email: string, password: string): Promise<boolean> => {
+  const signup = async (name: string, email: string, password: string, selectedExam?: string): Promise<boolean> => {
     try {
       const { user } = await createUserWithEmailAndPassword(auth, email, password);
       await updateProfile(user, { displayName: name }); // store name in Firebase user profile
+      
+      // Initialize profile with selected exam immediately
+      const profile = await initializeUserProfile(user.uid, email, name, selectedExam);
+      const localProgress = await initializeUserProgress(user.uid, name, email, selectedExam);
+      
+      // Update local user state immediately so UI updates
+      setUser({
+        id: user.uid,
+        name: name,
+        email: email,
+        role: 'student',
+        isTeacher: false,
+        selectedExam: selectedExam || "",
+      });
+      
       return true;
     } catch (error) {
       console.error("Signup error:", error);
-      return false;
+      throw error;
     }
   };
 

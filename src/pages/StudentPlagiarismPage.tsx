@@ -10,6 +10,9 @@ import { Assignment } from '@/types/plagiarism';
 import { getAssignments, getSubmission } from '@/hooks/lib/plagiarismStorage';
 import { FileText, ArrowLeft, CheckCircle, Clock, AlertCircle } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
+import { Toggle } from '@/components/ui/toggle';
+
+// Exam channels constant removed
 
 const StudentPlagiarismPage = () => {
   const navigate = useNavigate();
@@ -19,6 +22,7 @@ const StudentPlagiarismPage = () => {
   const [showSubmissionDialog, setShowSubmissionDialog] = useState(false);
   const [assignmentStatuses, setAssignmentStatuses] = useState<{ [key: string]: any }>({});
   const [existingSubmission, setExistingSubmission] = useState(null);
+  const [followedChannels, setFollowedChannels] = useState<string[]>([]); // Simplified for legacy compatibility if needed
 
   useEffect(() => {
     loadAssignments();
@@ -43,6 +47,8 @@ const StudentPlagiarismPage = () => {
     setSelectedAssignment(null);
     loadAssignments();
   };
+
+  // toggleChannel removed
 
   const getSubmissionStatus = async (assignment: Assignment) => {
     if (!user) return null;
@@ -89,10 +95,20 @@ const StudentPlagiarismPage = () => {
     updateStatuses();
   }, [assignments, user]);
 
+  const filteredAssignments = assignments.filter(a => {
+    // If user has a selected exam, strictly show that + general
+    if (user?.selectedExam) {
+      const userExam = user.selectedExam.toUpperCase();
+      return (a.examCategory?.toUpperCase() === userExam) || (a.examCategory === "General");
+    }
+    // Otherwise show all or general? For now, show all if no exam selected
+    return true; 
+  });
+
   const groupedAssignments = {
-    pending: assignments.filter(a => assignmentStatuses[a.id]?.status === 'pending'),
-    submitted: assignments.filter(a => assignmentStatuses[a.id]?.status === 'submitted'),
-    overdue: assignments.filter(a => assignmentStatuses[a.id]?.status === 'overdue'),
+    pending: filteredAssignments.filter(a => assignmentStatuses[a.id]?.status === 'pending'),
+    submitted: filteredAssignments.filter(a => assignmentStatuses[a.id]?.status === 'submitted'),
+    overdue: filteredAssignments.filter(a => assignmentStatuses[a.id]?.status === 'overdue'),
   };
 
 
@@ -107,6 +123,37 @@ const StudentPlagiarismPage = () => {
           View and submit your assignments
         </p>
       </div>
+
+      {/* Channels section removed for simplified exam-specific view */}
+      {user ? (
+        user.selectedExam ? (
+          <Card className="p-4 mb-8 border-primary/20 bg-primary/5 flex items-center justify-between shadow-sm">
+            <div className="flex items-center gap-4">
+              <div className="p-2 bg-primary/10 rounded-full">
+                <Badge variant="outline" className="font-bold border-primary/30 text-primary">
+                  {user.selectedExam.toUpperCase()}
+                </Badge>
+              </div>
+              <div>
+                <h3 className="text-sm font-bold uppercase tracking-wider text-primary">Your Focus: {user.selectedExam.toUpperCase()}</h3>
+                <p className="text-xs text-muted-foreground">Tailored daily assignments for your preparation goals.</p>
+              </div>
+            </div>
+            <Badge variant="secondary" className="bg-primary/20 text-primary border-primary/10">Active Plan</Badge>
+          </Card>
+        ) : (
+          <Card className="p-4 mb-8 border-yellow-200 bg-yellow-50 dark:bg-yellow-900/10 flex items-center justify-between">
+            <div className="flex items-center gap-3">
+              <AlertCircle className="w-5 h-5 text-yellow-600" />
+              <p className="text-sm text-yellow-800 dark:text-yellow-200">
+                Please select your target exam in your profile settings to get personalized daily assignments.
+              </p>
+            </div>
+          </Card>
+        )
+      ) : (
+        <div className="h-20 mb-8 animate-pulse bg-muted rounded-lg" />
+      )}
 
       {/* Summary Cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">

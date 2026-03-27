@@ -88,6 +88,7 @@ export interface UserProfile {
   };
   
   lastActive: Timestamp | any;
+  selectedExam?: string;
 }
 
 // ==================== HELPER FUNCTIONS ====================
@@ -219,13 +220,21 @@ const getInitialRating = (category: StudentCategory): number => {
 export const initializeUserProfile = async (
   userId: string,
   email: string,
-  name: string
+  name: string,
+  selectedExam?: string
 ): Promise<UserProfile> => {
   const userRef = doc(db, "users", userId);
   const userSnap = await getDoc(userRef);
   
   if (userSnap.exists()) {
-    return userSnap.data() as UserProfile;
+    const existingData = userSnap.data() as UserProfile;
+    // If selectedExam is provided but not in existing data, update it
+    if (selectedExam && (!existingData.selectedExam || existingData.selectedExam === "")) {
+      const userRef = doc(db, "users", userId);
+      await updateDoc(userRef, { selectedExam });
+      return { ...existingData, selectedExam };
+    }
+    return existingData;
   }
   
   // Create new user profile
@@ -251,6 +260,7 @@ export const initializeUserProfile = async (
     subjectPerformance: {},
     hasCompletedInitialTest: false,
     lastActive: serverTimestamp(),
+    selectedExam: selectedExam || "",
   };
   
   await setDoc(userRef, newProfile);

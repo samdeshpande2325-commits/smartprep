@@ -32,7 +32,7 @@ A comprehensive, intelligent educational platform designed to revolutionize exam
 
 ## 🎯 Overview
 
-**Edusmart+** is a next-generation educational platform that combines adaptive learning algorithms, comprehensive gamification, and intelligent plagiarism detection to create an engaging and effective learning environment for students preparing for competitive exams.
+Smart Prep is a comprehensive web-based platform designed to assist students in their preparation for competitive exams like GATE, JEE, NEET, and UPSC.
 
 The platform supports multiple examination systems including **GATE**, **JEE**, **CAT**, **NEET**, and **UPSC**, providing students with personalized learning paths, real-time progress tracking, and competitive leaderboards.
 

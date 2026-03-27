@@ -8,7 +8,7 @@ export const CTASection = () => {
           Ready to Start Your Success Journey?
         </h2>
         <p className="text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-          Join thousands of successful students who achieved their goals with EduSmart. 
+          Join thousands of successful students who achieved their goals with Smart Prep. 
           Start your preparation today and get ahead of the competition.
         </p>
       </div>

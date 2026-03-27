@@ -39,6 +39,8 @@ export interface UserProgress {
   
   // Last updated
   lastUpdated: string;
+  
+  selectedExam?: string;
 }
 
 export interface QuizAttempt {

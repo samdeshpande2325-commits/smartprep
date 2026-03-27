@@ -1,4 +1,4 @@
-// Sample data for the Smart Education Website
+// Sample data for the Smart Preparation Website
 
 import newsJeeImg from "@/assets/news-jee.jpg";
 import newsGateImg from "@/assets/news-gate.jpg";
@@ -19,60 +19,60 @@ import blogJourneyImg from "@/assets/blogJourneyImg.png";
 export const newsData = [
   {
     id: 1,
-    title: "JEE Main 2024 Registration Opens",
-    summary: "NTA announces JEE Main 2024 registration dates. Students can apply online from November 1st.",
-    date: "2024-01-15",
+    title: "JEE Main 2026 Session 2 Registration",
+    summary: "NTA has opened the registration for JEE Main 2026 April session. Candidates can apply until March 31, 2026.",
+    date: "2026-03-24",
     category: "JEE",
     image: newsJeeImg
   },
   {
     id: 2,
-    title: "GATE 2024 Results Declared",
-    summary: "Indian Institute of Science (IISc) releases GATE 2024 results. Check your score now.",
-    date: "2024-01-10",
-    category: "GATE",
+    title: "Karnataka PGCET 2026 Official Dates",
+    summary: "KEA has announced the tentative schedule for Karnataka PGCET 2026 for MBA, MCA, and M.Tech admissions.",
+    date: "2026-03-22",
+    category: "PGCET",
     image: newsGateImg
   },
   {
     id: 3,
-    title: "New CAT Pattern Announced",
-    summary: "IIMs announce significant changes in CAT 2024 pattern and syllabus.",
-    date: "2024-01-08",
-    category: "CAT",
+    title: "NEET UG 2026 Information Bulletin",
+    summary: "NTA has released the comprehensive information bulletin for NEET UG 2026. Exam scheduled for May 3rd.",
+    date: "2026-03-20",
+    category: "NEET",
     image: newsCatImg
   }
 ];
 export const blogData = [
   {
     id: 1,
-    title: "10 Effective Study Techniques for Competitive Exams",
-    excerpt: "Discover proven study methods that can dramatically improve your exam performance and retention rates.",
-    content: "Here is a detailed article about 10 effective study techniques. Use spaced repetition, active recall, and practice tests to maximize your retention. Stay organized and take regular breaks for best results. Understanding your learning style is crucial for selecting the right techniques. Create a study environment that minimizes distractions and enhances focus. Combine multiple techniques for better results and long-term retention. Track your progress regularly to identify areas needing improvement. Remember that consistency matters more than intensive cramming sessions.",
-    author: "Dr. Sarah Johnson",
-    date: "2024-01-12",
-    readTime: "8 min read",
-    category: "Study Tips",
+    title: "Mastering PGCET Karnataka 2026: Strategy Guide",
+    excerpt: "With the 2026 notification out, here is how you should prepare for MBA and MCA admissions.",
+    content: "Karnataka PGCET 2026 is around the corner. Focusing on fundamentals and previous year question papers is the key. For MBA candidates, proficiency in Proficiency in English, General Knowledge, Reasoning and General Intelligence, and Quantitative Analysis is essential. MCA aspirants should focus on Mathematics, Logical Reasoning, and Computer Awareness. Consistency in practice and regular mock tests conducted by KEA style platforms like Smart Prep will give you the edge. Start your preparation early to cover the vast syllabus comprehensively. Analyze your mock test results to identify and strengthen weak areas. Develop a balanced study plan that gives equal weight to all sections. Stay updated with the latest KEA notifications through official channels. Remember that speed and accuracy are equally important in this competitive exam.",
+    author: "Editorial Team",
+    date: "2026-03-25",
+    readTime: "10 min read",
+    category: "PGCET",
     image: blogStudyImg
   },
   {
     id: 2,
-    title: "Time Management Strategies for GATE Preparation",
-    excerpt: "Learn how to optimize your study schedule and manage time effectively during GATE preparation.",
-    content: "This article covers time management tips for GATE. Prioritize topics, set realistic goals, and use a planner. Regular revision and mock tests are key to success. Break down your syllabus into manageable weekly targets to avoid overwhelming yourself. Allocate more time to challenging subjects while maintaining touch with easier topics. Use time-blocking techniques to dedicate specific hours to different subjects. Analyze your mock test performance to optimize your study schedule accordingly. Leave buffer time for unexpected challenges and additional revision needs. Balance preparation with adequate rest to maintain peak cognitive performance.",
+    title: "Final Countdown for JEE Main 2026 April Session",
+    excerpt: "The April session is the last chance for many. Here's your 30-day revision masterplan.",
+    content: "As the registration for JEE Main 2024 Session 2 closes, it's time to shift to revision mode. Focus on high-weightage topics in Physics, Chemistry, and Mathematics. Daily mock tests and analysis should be your primary activity now. Ensure that you have a deep understanding of core concepts rather than just memorizing formulas. Practice solving problems under timed conditions to improve your speed and accuracy. Review all your previous mistakes from mock tests to avoid repeating them in the actual exam. Maintain a healthy lifestyle with adequate sleep and nutritious food for optimal mental performance. Stay positive and believe in your preparation to manage exam-day stress effectively. Focus on quick revision notes for last-minute review of important concepts. Remember that every mark counts in this highly competitive exam.",
     author: "Prof. Rajesh Kumar",
-    date: "2024-01-10",
-    readTime: "6 min read",
-    category: "GATE",
+    date: "2026-03-23",
+    readTime: "12 min read",
+    category: "JEE",
     image: blogTimeImg
   },
   {
     id: 3,
-    title: "Mental Health During Exam Preparation",
-    excerpt: "Maintaining psychological well-being while preparing for competitive exams is crucial for success.",
-    content: "Maintaining mental health is crucial. Practice mindfulness, take breaks, and seek support when needed. Balance your studies with relaxation and hobbies. Recognize early signs of burnout such as fatigue, irritability, and declining motivation. Establish a support network of friends, family, and peers who understand your journey. Exercise regularly to release endorphins and reduce stress hormones naturally. Get adequate sleep as it's essential for memory consolidation and cognitive function. Don't hesitate to consult mental health professionals if anxiety becomes overwhelming. Remember that your well-being is more important than any exam result.",
+    title: "Mental Preparation for NEET UG 2026",
+    excerpt: "With the exam scheduled for May 2026, managing stress is as important as biology revision.",
+    content: "NEET UG 2026 is one of the most stressful exams. Prioritizing mental well-being alongside rigorous study schedules is crucial. Practice mindfulness, take breaks, and reach out for support if needed to manage pressure. Recognize early signs of burnout and address them proactively to maintain consistent preparation quality. Establish a supportive study environment that minimizes distractions and enhances focus. Engage in light physical activities to reduce stress levels and improve overall cognitive function. Maintain regular sleep patterns to ensure your brain is well-rested for optimal information retention. Focus on positive visualization techniques to build confidence and reduce exam-day anxiety. Connect with peers who share similar goals to provide mutual encouragement and support. Remember that a calm mind is essential for performing your best in high-pressure situations.",
     author: "Dr. Priya Sharma",
-    date: "2024-01-08",
-    readTime: "7 min read",
+    date: "2026-03-21",
+    readTime: "9 min read",
     category: "Wellness",
     image: blogMentalImg
   },
@@ -82,18 +82,18 @@ export const blogData = [
     excerpt: "Explore how technology is transforming education and exam prep.",
     content: "Explore how technology is transforming education and exam prep. From AI tutors to adaptive learning platforms, technology is making learning more personalized and effective. Virtual reality classrooms are creating immersive learning experiences for complex concepts. Gamification elements are increasing student engagement and making learning more enjoyable. Data analytics help educators identify student weaknesses and customize interventions accordingly. Blockchain technology is being used to verify credentials and create portable learning records. Mobile learning apps enable students to study anytime, anywhere at their convenience. The integration of IoT devices is creating smart classrooms with enhanced interactive capabilities.",
     author: "Amit Verma",
-    date: "2024-02-01",
+    date: "2026-03-15",
     readTime: "5 min read",
     category: "Technology",
     image: blogTechImg
   },
   {
     id: 5,
-    title: "From Failure to GATE Topper: The Story of Neha Singh",
-    excerpt: "After two failed attempts, Neha cracked GATE 2024 with AIR 58. Read how persistence changed her journey.",
-    content: "After facing setbacks in two attempts, Neha's journey to becoming a GATE topper is truly inspiring. She restructured her approach, focused on fundamentals, and maintained consistency in her preparation. Her story teaches us that failure is not the end, but a stepping stone to success. Neha analyzed her previous mistakes and identified knowledge gaps systematically. She joined a study group which provided motivation and accountability throughout her journey. Regular self-assessment through mock tests helped her track improvement and build confidence. She developed a positive mindset by celebrating small wins and learning from setbacks. Her dedication to understanding concepts deeply rather than rote memorization paid off. Neha's transformation shows that perseverance and smart work can overcome initial failures.",
+    title: "Success Story: How Arnav Cracked Karnataka PGCET 2025",
+    excerpt: "Arnav shares his journey of balancing a full-time job while preparing for PGCET.",
+    content: "Arnav's story is a testament to the power of consistent preparation. Despite working 9 to 5, he managed to secure a top rank in PGCET 2025 by dedicating 3 hours every night and using weekend bootcamps. He focused on high-weightage topics and used adaptive learning platforms like Smart Prep to optimize his study time. His strategy of focusing on conceptual clarity rather than rote learning proved effective. He meticulously analyzed previous years' question patterns to identify frequently asked topics. Regular practice of logical reasoning and quantitative aptitude improved his speed significantly. He joined online communities to discuss complex problems and gain new perspectives. Arnav emphasized the importance of maintaining mental resilience throughout the demanding preparation phase. His achievement demonstrates that with discipline and the right resources, anybody can succeed in competitive exams.",
     author: "Editorial Team",
-    date: "2024-01-05",
+    date: "2026-03-10",
     readTime: "5 min read",
     category: "Success Stories",
     image: blogSuccessImg
@@ -104,18 +104,18 @@ export const blogData = [
     excerpt: "A time-tested productivity method that helps students maintain focus and avoid burnout during long study hours.",
     content: "The Pomodoro Technique is a time management method that uses a timer to break work into focused 25-minute intervals, separated by short breaks. This approach helps maintain high levels of focus while preventing mental fatigue. Learn how to implement this technique effectively in your study routine. Choose a single task to focus on during each Pomodoro session. After four Pomodoros, take a longer break of 15-30 minutes to recharge. Eliminate all distractions including phone notifications during your focused intervals. Track completed Pomodoros to measure productivity and identify peak performance times. Adjust interval lengths based on your personal focus capacity and subject complexity. The technique works best when combined with proper planning and task prioritization.",
     author: "Ritika Patel",
-    date: "2024-01-04",
+    date: "2026-03-05",
     readTime: "6 min read",
     category: "Study Tips",
     image: blogPomodoroImg
   },
   {
     id: 7,
-    title: "GATE 2025 Syllabus Simplified: Key Changes & Topics to Focus",
-    excerpt: "A breakdown of the latest syllabus changes for GATE 2025, including high-weightage subjects and expert tips.",
-    content: "A comprehensive analysis of the GATE 2025 syllabus changes. We break down the high-weightage topics, highlight new additions, and provide strategic advice for preparation. Special focus on updated sections and recommended study resources. New emphasis on application-based questions requires deeper conceptual understanding rather than memorization. Data structures and algorithms now carry increased weightage in computer science papers. Environmental engineering topics have been updated to reflect current sustainability challenges. Machine learning fundamentals have been added to several engineering streams. The exam pattern now includes more multi-select questions testing comprehensive knowledge. Updated reference materials and standard textbooks are recommended for thorough coverage.",
+    title: "GATE 2026/27 Syllabus: Preparing for the Next Cycle",
+    excerpt: "Start your GATE preparation early with this simplified breakdown of key topics for 2026.",
+    content: "Analyzing the projected syllabus for GATE 2026. Early birds get the advantage in exams as tough as GATE. We look at core engineering subjects that remain constant and new elective trends. Begin by building a solid foundation in mathematics and general aptitude, which are common across all streams. Focus on understanding fundamental principles deeply before moving on to advanced applications. Regularly solve previous years' papers to get familiar with the exam format and difficulty level. Stay updated with any official KEA or IIT announcements regarding syllabus modifications. Join professional forums to stay informed about the latest trends and resources. Consistent daily study rather than sporadic intensive sessions will lead to better retention. Plan your preparation in phases with dedicated time for learning, practice, and extensive revision.",
     author: "Prof. Manish Tiwari",
-    date: "2024-01-03",
+    date: "2026-03-01",
     readTime: "8 min read",
     category: "GATE",
     image: blogGateImg
@@ -126,18 +126,18 @@ export const blogData = [
     excerpt: "Learn practical breathing and mindfulness exercises to stay calm and confident before and during exams.",
     content: "Discover practical mindfulness exercises designed specifically for students. Learn breathing techniques, meditation practices, and stress-management strategies that can help you stay calm and focused during exam preparation and on the big day. Practice the 4-7-8 breathing technique to activate your parasympathetic nervous system instantly. Body scan meditation helps identify and release physical tension caused by stress. Mindful walking breaks can refresh your mind between intense study sessions. Visualization exercises build confidence by mentally rehearsing successful exam performance. Keep a gratitude journal to maintain perspective and positive mental state. Progressive muscle relaxation techniques reduce physical symptoms of anxiety effectively.",
     author: "Dr. Aisha Khan",
-    date: "2024-01-02",
+    date: "2026-02-28",
     readTime: "7 min read",
     category: "Wellness",
     image: blogMindfulnessImg
   },
   {
     id: 9,
-    title: "AI in Education: How Smart Systems Personalize Learning",
-    excerpt: "Artificial Intelligence is reshaping education by offering customized learning paths and real-time feedback.",
-    content: "An in-depth look at how AI is revolutionizing education. From adaptive learning algorithms to intelligent tutoring systems, explore how technology is creating personalized learning experiences. Real-world examples and future trends in educational technology. AI-powered assessment tools provide instant feedback and identify learning gaps accurately. Natural language processing enables conversational interfaces for doubt resolution anytime. Predictive analytics help forecast student performance and suggest intervention strategies early. Personalized content recommendations ensure students focus on relevant materials for their level. Automated grading systems free up educators to focus on mentoring and guidance. Ethical considerations around data privacy and algorithmic bias remain important challenges.",
+    title: "AI in Learning: How Smart Systems Personalize Preparation",
+    excerpt: "Artificial Intelligence is reshaping preparation by offering customized learning paths and real-time feedback.",
+    content: "An in-depth look at how AI is revolutionizing preparation. From adaptive learning algorithms to intelligent tutoring systems, explore how technology is creating personalized learning experiences. Real-world examples and future trends in educational technology. AI-powered assessment tools provide instant feedback and identify learning gaps accurately. Natural language processing enables conversational interfaces for doubt resolution anytime. Predictive analytics help forecast student performance and suggest intervention strategies early. Personalized content recommendations ensure students focus on relevant materials for their level. Automated grading systems free up educators to focus on mentoring and guidance. Ethical considerations around data privacy and algorithmic bias remain important challenges.",
     author: "Rahul Mehta",
-    date: "2024-01-01",
+    date: "2026-02-20",
     readTime: "10 min read",
     category: "Technology",
     image: blogAIImg
@@ -159,138 +159,61 @@ export const gateData = {
   studyMaterial: [
     {
       id: 1,
-      title: "Engineering Mathematics",
-      description: "Complete study material covering Linear Algebra, Calculus, and Differential Equations",
+      title: "GATE 2026 Engineering Mathematics",
+      description: "Advanced Calculus, Linear Algebra, and Probability with 2026 pattern analysis",
       type: "PDF",
-      size: "12.5 MB",
-      lessons: 45,
-      downloadUrl: "https://www.youtube.com/watch?v=WR9qCSXJlyY&list=PLBlnK6fEyqRhqJPDXcvYlLfXPh37L89g3"
+      size: "14.2 MB",
+      lessons: 50,
+      downloadUrl: "https://gate2026.iitr.ac.in/syllabus/"
     },
     {
       id: 2,
-      title: "Computer Science Fundamentals",
-      description: "Data Structures, Algorithms, Computer Networks, and Operating Systems",
+      title: "Core CS: Algorithms & Data Structures",
+      description: "Comprehensive guide for 2026 GATE CS aspirants including new ML fundamentals",
       type: "Video Series",
-      duration: "24 hours",
-      lessons: 120,
+      duration: "32 hours",
+      lessons: 140,
       downloadUrl: "https://www.youtube.com/watch?v=zg9ih6SVACc&list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU"
     },
     {
       id: 3,
-      title: "Database Management Systems",
-      description: "SQL, NoSQL, Transaction Management, and Query Optimization",
+      title: "GATE Practice Workbook 2026",
+      description: "1000+ Practice questions with detailed solutions and shortcuts",
       type: "PDF + Practice",
-      size: "8.2 MB",
-      lessons: 28,
-      downloadUrl: "https://www.youtube.com/watch?v=kBdlM6hNDAE&list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y"
+      size: "18.5 MB",
+      lessons: 45,
+      downloadUrl: "https://gate2026.iitr.ac.in/previous-year-question-papers/"
     }
   ],
   
   previousPapers: [
-    {
-      id: 1,
-      year: 2023,
-      title: "GATE CS 2023 - Set 1",
-      questions: 65,
-      marks: 100,
-      duration: "3 hours",
-      downloadUrl: "https://drive.google.com/file/d/1example_gate_2023/view"
-    },
-    {
-      id: 2,
-      year: 2023,
-      title: "GATE CS 2023 - Set 2",
-      questions: 65,
-      marks: 100,
-      duration: "3 hours",
-      downloadUrl: "https://www.geeksforgeeks.org/gate-cs-2023-question-papers/"
-    },
-    {
-      id: 3,
-      year: 2022,
-      title: "GATE CS 2022 - Set 1",
-      questions: 65,
-      marks: 100,
-      duration: "3 hours",
-      downloadUrl: "https://www.geeksforgeeks.org/gate-cs-2022-question-papers/"
-    },
-    {
-      id: 4,
-      year: 2022,
-      title: "GATE CS 2022 - Set 2",
-      questions: 65,
-      marks: 100,
-      duration: "3 hours",
-      downloadUrl: "https://www.geeksforgeeks.org/gate-cs-previous-year-papers/"
-    }
+    { id: 1, year: 2025, title: "GATE CS 2025 (Latest)", questions: 65, marks: 100, duration: "3 hours", downloadUrl: "https://gate2025.iitr.ac.in/" },
+    { id: 2, year: 2024, title: "GATE CS 2024", questions: 65, marks: 100, duration: "3 hours", downloadUrl: "https://gate.iisc.ac.in/" },
+    { id: 3, year: 2023, title: "GATE CS 2023", questions: 65, marks: 100, duration: "3 hours", downloadUrl: "https://gate.iitk.ac.in/" }
   ],
   
   updates: [
     {
       id: 1,
-      title: "GATE 2025 Notification Released",
-      date: "2024-01-15",
+      title: "GATE 2026 Schedule Released",
+      date: "2026-03-24",
       type: "Important",
-      content: "IIT Roorkee releases official notification for GATE 2025. Registration starts from August 2024."
+      content: "Official notification for GATE 2026 is out. Exam sessions to begin in Feb 2026."
     },
     {
       id: 2,
-      title: "New Syllabus Changes for CS",
-      date: "2024-01-10",
+      title: "Syllabus Update: Data Science Section",
+      date: "2026-03-20",
       type: "Update",
-      content: "Minor updates in Computer Science syllabus. Machine Learning topics added to the curriculum."
-    },
-    {
-      id: 3,
-      title: "Mock Test Series Available",
-      date: "2024-01-08",
-      type: "Announcement",
-      content: "Free mock test series for GATE 2025 is now available. Attempt unlimited practice tests."
+      content: "Expanded weightage for Linear Algebra and Probability in CS/DS papers."
     }
   ],
   
   syllabus: {
-    "Engineering Mathematics": [
-      "Linear Algebra",
-      "Calculus",
-      "Differential Equations",
-      "Complex Variables",
-      "Probability and Statistics",
-      "Numerical Methods"
-    ],
-    "Digital Logic": [
-      "Boolean Algebra",
-      "Combinational Circuits",
-      "Sequential Circuits",
-      "Number Representations"
-    ],
-    "Computer Organization": [
-      "Machine Instructions",
-      "Addressing Modes",
-      "ALU and Control Unit",
-      "Memory Hierarchy",
-      "I/O Interface"
-    ],
-    "Programming and Data Structures": [
-      "C Programming",
-      "Arrays and Pointers",
-      "Functions and Recursion",
-      "Data Structures",
-      "Algorithms"
-    ],
-    "Algorithms": [
-      "Asymptotic Analysis",
-      "Sorting and Searching",
-      "Graph Algorithms",
-      "Dynamic Programming",
-      "Greedy Algorithms"
-    ],
-    "Theory of Computation": [
-      "Regular Languages",
-      "Context-Free Languages",
-      "Turing Machines",
-      "Undecidability"
-    ]
+    "Engineering Mathematics": ["Linear Algebra", "Calculus", "Differential Equations", "Probability", "Statistics"],
+    "Digital Logic": ["Boolean Algebra", "Combinational Circuits", "Sequential Circuits"],
+    "Computer Organization": ["Machine Instructions", "ALU", "Memory Hierarchy", "I/O Interface"],
+    "Programming & DS": ["C Programming", "Recursion", "Arrays", "Stacks", "Queues", "Linked Lists", "Trees", "Graphs"]
   }
 };
 
@@ -398,6 +321,24 @@ export const quizQuestions: {
 
 export const examOptions = [
   {
+    id: "pgcet",
+    name: "PGCET",
+    fullName: "Karnataka Post Graduate Common Entrance Test",
+    description: "Entrance exam for MBA, MCA, and M.Tech courses in Karnataka",
+    subjects: ["Mathematics", "Logical Reasoning", "General Awareness"],
+    icon: "🎓",
+    status: "available"
+  },
+  {
+    id: "kcet",
+    name: "KCET",
+    fullName: "Karnataka Common Entrance Test",
+    description: "State-level entrance exam for Engineering and Pharmacy courses",
+    subjects: ["Physics", "Chemistry", "Mathematics"],
+    icon: "🏛️",
+    status: "available"
+  },
+  {
     id: "jee",
     name: "JEE",
     fullName: "Joint Entrance Examination",
@@ -453,52 +394,63 @@ export const examOptions = [
   }
 ];
 
+// KCET Data
+export const kcetData = {
+  studyMaterial: [], // Handled by ResourceList
+  previousPapers: [],
+  updates: [
+    { id: 1, title: "KCET 2026 Registration", date: "2026-03-24", type: "Important", content: "KEA to open registration for KCET 2026 next month." }
+  ],
+  syllabus: {
+    "Physics": ["PUC I & II Physics"],
+    "Chemistry": ["PUC I & II Chemistry"],
+    "Mathematics": ["PUC I & II Mathematics"]
+  }
+};
+
 // JEE Data
 export const jeeData = {
   studyMaterial: [
     {
       id: 1,
-      title: "Physics Complete Guide",
-      description: "Mechanics, Thermodynamics, Optics, and Modern Physics with solved examples",
+      title: "JEE Main 2026 Physics Handbook",
+      description: "Quick revision notes for Mechanics, Modern Physics, and Electromagnetism",
       type: "PDF",
-      size: "15.2 MB",
-      lessons: 52,
-      downloadUrl: "https://www.youtube.com/watch?v=dhXV3KHoLJo&list=PLm_MSClsnwm8fM9R_EN88YVB7aXHPZKRl"
+      size: "18.5 MB",
+      lessons: 60,
+      downloadUrl: "https://jeemain.nta.nic.in/"
     },
     {
       id: 2,
-      title: "Chemistry Master Class",
-      description: "Physical, Organic, and Inorganic Chemistry with practice problems",
-      type: "Video Series",
-      duration: "30 hours",
-      lessons: 145,
-      downloadUrl: "https://www.youtube.com/watch?v=WfLogsfK-uc&list=PL8dPuuaLjXtPHzzYuWy6fYEaX9mQQ8oGr"
+      title: "Organic Chemistry Master Roadmap",
+      description: "Crucial reactions and mechanisms for JEE Advanced 2026",
+      type: "Visual Guide",
+      duration: "15 hours",
+      lessons: 80,
+      downloadUrl: "https://jeemain.nta.nic.in/"
     },
     {
       id: 3,
-      title: "Mathematics Problem Solving",
-      description: "Calculus, Algebra, Trigonometry, and Coordinate Geometry",
-      type: "PDF + Practice",
-      size: "12.8 MB",
-      lessons: 65,
+      title: "Mathematics Marathon 2026",
+      description: "Calculus and Algebra intensive problem-solving sessions",
+      type: "Video + PDF",
+      size: "25 MB",
+      lessons: 100,
       downloadUrl: "https://www.youtube.com/watch?v=WUvTyaaNkzM&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr"
     }
   ],
   previousPapers: [
-    { id: 1, year: 2023, title: "JEE Main 2023 - Session 1", questions: 90, marks: 300, duration: "3 hours", downloadUrl: "https://www.embibe.com/exams/jee-main-question-paper/" },
-    { id: 2, year: 2023, title: "JEE Main 2023 - Session 2", questions: 90, marks: 300, duration: "3 hours", downloadUrl: "https://www.allen.ac.in/jee-main-previous-year-papers" },
-    { id: 3, year: 2022, title: "JEE Main 2022 - Session 1", questions: 90, marks: 300, duration: "3 hours", downloadUrl: "https://www.vedantu.com/jee/jee-main-question-papers" },
-    { id: 4, year: 2022, title: "JEE Advanced 2022", questions: 54, marks: 306, duration: "3 hours", downloadUrl: "https://jeeadv.ac.in/past_qps.php" }
+    { id: 1, year: 2025, title: "JEE Main 2025 - All Shifts", questions: 90, marks: 300, duration: "3 hours", downloadUrl: "https://jeemain.nta.nic.in/" },
+    { id: 2, year: 2024, title: "JEE Advanced 2024", questions: 54, marks: 360, duration: "6 hours", downloadUrl: "https://jeeadv.ac.in/" }
   ],
   updates: [
-    { id: 1, title: "JEE Main 2025 Dates Announced", date: "2024-01-15", type: "Important", content: "NTA releases JEE Main 2025 schedule. First session in January, second in April." },
-    { id: 2, title: "New Exam Pattern Updates", date: "2024-01-10", type: "Update", content: "Changes in numerical value questions distribution across all three subjects." },
-    { id: 3, title: "Free Mock Tests Available", date: "2024-01-08", type: "Announcement", content: "Practice with full-length JEE Main and Advanced mock tests." }
+    { id: 1, title: "April Session Registration Open", date: "2026-03-24", type: "Important", content: "Last date to apply for JEE Main 2026 Session 2 is March 31." },
+    { id: 2, title: "Mock Test 4 Released", date: "2026-03-22", type: "Update", content: "National test series mock 4 is now live on the NTA app." }
   ],
   syllabus: {
-    "Physics": ["Mechanics", "Thermodynamics", "Electromagnetism", "Optics", "Modern Physics", "Waves"],
-    "Chemistry": ["Physical Chemistry", "Organic Chemistry", "Inorganic Chemistry", "Chemical Bonding", "Periodic Table"],
-    "Mathematics": ["Algebra", "Calculus", "Trigonometry", "Coordinate Geometry", "Vectors", "Probability"]
+    "Physics": ["Mechanics", "Heat & Thermo", "Electrostatics", "Magnetism", "Optics", "Modern Physics"],
+    "Chemistry": ["Atomic Structure", "Chemical Bonding", "Organic Mechanisms", "Coordination Compounds"],
+    "Mathematics": ["Complex Numbers", "Matrices", "Calculus", "Probability", "Coordinate Geometry"]
   }
 };
 
@@ -602,54 +554,85 @@ export const neetData = {
   }
 };
 
-// UPSC Data
 export const upscData = {
   studyMaterial: [
     {
       id: 1,
-      title: "General Studies Paper I",
-      description: "Indian Heritage, History, Geography, and Society",
+      title: "UPSC 2026 GS Foundations",
+      description: "Indian History, Polity, and Economy revised for 2026",
       type: "PDF",
-      size: "22.5 MB",
-      lessons: 95,
-      downloadUrl: "https://www.youtube.com/watch?v=VTdHOMj7bHY&list=PLVOgwA_DiGzoqQsGjmamTu6f_ZAYmAzT9"
+      size: "35 MB",
+      lessons: 120,
+      downloadUrl: "https://www.upsc.gov.in/"
     },
     {
       id: 2,
-      title: "General Studies Paper II",
-      description: "Governance, Constitution, Polity, Social Justice",
-      type: "Video Series",
-      duration: "45 hours",
-      lessons: 180,
-      downloadUrl: "https://www.youtube.com/watch?v=zWHe_JYhEVY&list=PLVOgwA_DiGzoSiPTLN1cW1wz6prNvA_AH"
-    },
-    {
-      id: 3,
-      title: "Current Affairs & News Analysis",
-      description: "Monthly compilations, editorials, and PIB analysis",
-      type: "PDF + Practice",
-      size: "15.8 MB",
-      lessons: 120,
-      downloadUrl: "https://www.youtube.com/watch?v=oN_L2uBnPKs&list=PLVOgwA_DiGzpVRoAQDQm_6Z0OrJqP1g8y"
+      title: "Current Affairs 2026 Roundup",
+      description: "Daily analysis of The Hindu and Indian Express editorials",
+      type: "Video",
+      duration: "50 hours",
+      lessons: 200,
+      downloadUrl: "https://www.upsc.gov.in/"
     }
   ],
   previousPapers: [
-    { id: 1, year: 2023, title: "UPSC Prelims 2023 - GS Paper I", questions: 100, marks: 200, duration: "2 hours", downloadUrl: "https://www.drishtiias.com/hindi/mains-practice-question/previous-year-question-papers" },
-    { id: 2, year: 2023, title: "UPSC Prelims 2023 - CSAT", questions: 80, marks: 200, duration: "2 hours", downloadUrl: "https://www.insightsonindia.com/upsc-previous-year-papers/" },
-    { id: 3, year: 2022, title: "UPSC Prelims 2022 - GS Paper I", questions: 100, marks: 200, duration: "2 hours", downloadUrl: "https://www.clearias.com/upsc-previous-year-question-papers/" },
-    { id: 4, year: 2022, title: "UPSC Mains 2022 - Essay", questions: 2, marks: 250, duration: "3 hours", downloadUrl: "https://www.visionias.in/upsc-previous-year-papers" }
+    { id: 1, year: 2025, title: "Prelims 2025 GS-1", questions: 100, marks: 200, duration: "2 hours", downloadUrl: "https://www.upsc.gov.in/" },
+    { id: 2, year: 2024, title: "Mains 2024 GS-1", questions: 20, marks: 250, duration: "3 hours", downloadUrl: "https://www.upsc.gov.in/" }
   ],
   updates: [
-    { id: 1, title: "UPSC CSE 2025 Calendar Released", date: "2024-01-15", type: "Important", content: "UPSC announces Civil Services Examination 2025 schedule. Prelims in May." },
-    { id: 2, title: "New Optional Subjects Added", date: "2024-01-10", type: "Update", content: "UPSC adds new optional subjects for Mains examination." },
-    { id: 3, title: "Interview Guidance Program", date: "2024-01-08", type: "Announcement", content: "Free personality test and interview preparation resources available." }
+    { id: 1, title: "Prelims 2026 Notification", date: "2026-03-24", type: "Important", content: "Official schedule for Civil Services 2026 preliminary exam." },
+    { id: 2, title: "CSAT Syllabus Refined", date: "2026-03-15", type: "Update", content: "Minor adjustments in Quantitative Aptitude section of CSAT." }
   ],
   syllabus: {
-    "History": ["Ancient India", "Medieval India", "Modern India", "Art & Culture", "World History"],
-    "Geography": ["Physical Geography", "Indian Geography", "World Geography", "Environment & Ecology"],
-    "Polity": ["Constitution", "Governance", "Social Justice", "International Relations"],
-    "Economy": ["Indian Economy", "Economic Development", "Budget", "Banking & Finance"],
-    "Science & Technology": ["Current Developments", "Space", "IT", "Biotechnology"],
-    "Current Affairs": ["National Issues", "International Events", "Government Schemes", "Reports & Indices"]
+    "History": ["Ancient", "Medieval", "Modern", "Post-Independence"],
+    "Polity": ["Constitution", "Governance", "Panchayati Raj"],
+    "Geography": ["Physical", "Human", "Economic", "Indian Map"]
+  }
+};
+
+// PGCET Data
+export const pgcetData = {
+  studyMaterial: [
+    {
+      id: 1,
+      title: "MBA Quantitative Analysis",
+      description: "Complete guide to Arithmetic, Algebra, and Statistics for PGCET",
+      type: "PDF",
+      size: "12 MB",
+      lessons: 40,
+      downloadUrl: "https://cetonline.karnataka.gov.in/kea/"
+    },
+    {
+      id: 2,
+      title: "MCA Computer Awareness",
+      description: "Operating Systems, C Programming, and Data Structures basics",
+      type: "Video Series",
+      duration: "18 hours",
+      lessons: 65,
+      downloadUrl: "https://cetonline.karnataka.gov.in/kea/"
+    },
+    {
+      id: 3,
+      title: "Proficiency in English",
+      description: "Grammar, Vocabulary, and Comprehension strategies",
+      type: "PDF",
+      size: "8 MB",
+      lessons: 30,
+      downloadUrl: "https://cetonline.karnataka.gov.in/kea/"
+    }
+  ],
+  previousPapers: [
+    { id: 1, year: 2025, title: "PGCET 2025 MBA", questions: 100, marks: 100, duration: "2 hours", downloadUrl: "https://cetonline.karnataka.gov.in/kea/" },
+    { id: 2, year: 2024, title: "PGCET 2024 MCA", questions: 100, marks: 100, duration: "2 hours", downloadUrl: "https://cetonline.karnataka.gov.in/kea/" }
+  ],
+  updates: [
+    { id: 1, title: "PGCET 2026 Dates Announced", date: "2026-03-22", type: "Important", content: "KEA to conduct PGCET 2026 for MBA/MCA in August 2026." },
+    { id: 2, title: "New Pattern Clarification", date: "2026-03-18", type: "Update", content: "No negative marking for the 2026 academic cycle." }
+  ],
+  syllabus: {
+    "Mathematics": ["Algebra", "Trigonometry", "Analytical Geometry", "Calculus"],
+    "Logical Reasoning": ["Puzzles", "Data Sufficiency", "Syllogisms", "Venn Diagrams"],
+    "English": ["Grammar", "Idioms", "Reading Comprehension", "Synonyms"],
+    "Computer Awareness": ["Architecture", "Operating Systems", "Networking", "Database"]
   }
 };

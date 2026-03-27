@@ -24,6 +24,7 @@ export const CreateAssignmentDialog = ({ onAssignmentCreated }: CreateAssignment
   const [maxScore, setMaxScore] = useState(100);
   const [dueDate, setDueDate] = useState('');
   const [codeLanguage, setCodeLanguage] = useState('javascript');
+  const [examCategory, setExamCategory] = useState('General');
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -39,6 +40,7 @@ export const CreateAssignmentDialog = ({ onAssignmentCreated }: CreateAssignment
       dueDate: new Date(dueDate).toISOString(),
       maxScore,
       instructions,
+      examCategory,
       ...(type === 'code' && { codeLanguage }),
     };
 
@@ -52,6 +54,7 @@ export const CreateAssignmentDialog = ({ onAssignmentCreated }: CreateAssignment
     setMaxScore(100);
     setDueDate('');
     setCodeLanguage('javascript');
+    setExamCategory('General');
     setOpen(false);
     
     onAssignmentCreated?.();
@@ -121,7 +124,6 @@ export const CreateAssignmentDialog = ({ onAssignmentCreated }: CreateAssignment
               />
             </div>
           </div>
-
           {type === 'code' && (
             <div>
               <Label htmlFor="codeLanguage">Programming Language</Label>
@@ -140,16 +142,36 @@ export const CreateAssignmentDialog = ({ onAssignmentCreated }: CreateAssignment
               </Select>
             </div>
           )}
-
-          <div>
-            <Label htmlFor="dueDate">Due Date *</Label>
-            <Input
-              id="dueDate"
-              type="datetime-local"
-              value={dueDate}
-              onChange={(e) => setDueDate(e.target.value)}
-              required
-            />
+          
+          <div className="grid grid-cols-2 gap-4">
+            <div>
+              <Label htmlFor="examCategory">Study Channel *</Label>
+              <Select value={examCategory} onValueChange={setExamCategory}>
+                <SelectTrigger>
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="General">General</SelectItem>
+                  <SelectItem value="JEE">JEE</SelectItem>
+                  <SelectItem value="NEET">NEET</SelectItem>
+                  <SelectItem value="GATE">GATE</SelectItem>
+                  <SelectItem value="CAT">CAT</SelectItem>
+                  <SelectItem value="UPSC">UPSC</SelectItem>
+                  <SelectItem value="PGCET">PGCET Karnataka</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+            
+            <div>
+              <Label htmlFor="dueDate">Due Date *</Label>
+              <Input
+                id="dueDate"
+                type="datetime-local"
+                value={dueDate}
+                onChange={(e) => setDueDate(e.target.value)}
+                required
+              />
+            </div>
           </div>
 
           <div>

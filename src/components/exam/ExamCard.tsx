@@ -59,7 +59,7 @@ export const ExamCard = ({
         </div>
 
         <div className="pt-4">
-          {['gate', 'jee', 'cat', 'neet', 'upsc'].includes(id) ? (
+          {['gate', 'jee', 'cat', 'neet', 'upsc', 'pgcet'].includes(id) ? (
             <Link to={`/${id}`}>
               <Button className="w-full" variant="default">
                 Start {name} Preparation

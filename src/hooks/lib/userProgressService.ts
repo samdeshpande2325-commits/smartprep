@@ -12,7 +12,7 @@ const STORAGE_KEYS = {
 /**
  * Initialize user progress for a new user
  */
-export const initializeUserProgress = (userId: string, userName: string, email: string): UserProgress => {
+export const initializeUserProgress = (userId: string, userName: string, email: string, selectedExam?: string): UserProgress => {
   const progress: UserProgress = {
     userId,
     userName,
@@ -32,6 +32,7 @@ export const initializeUserProgress = (userId: string, userName: string, email: 
     longestStreak: 0,
     badges: ['🎓 Beginner'],
     lastUpdated: new Date().toISOString(),
+    selectedExam: selectedExam || "",
   };
   
   saveUserProgress(progress);
@@ -71,6 +72,7 @@ export const getUserProgress = async (userId: string): Promise<UserProgress | nu
       longestStreak: profile.longestStreak || 0, // Fetch from Firebase
       badges: [],
       lastUpdated: new Date().toISOString(),
+      selectedExam: profile.selectedExam || "",
     };
 
     return progress;

@@ -1,5 +1,8 @@
 import { Assignment, Submission, PlagiarismAnalysis } from '@/types/plagiarism';
 import * as firebaseService from './firebasePlagiarismService';
+import { getDailyAssignments } from '@/data/assignmentData';
+import { auth } from '@/firebase';
+import { getUserProfile } from './firebaseUserService';
 
 // ============================================
 // ASSIGNMENT MANAGEMENT
@@ -21,7 +24,36 @@ export const saveAssignment = async (assignment: Assignment | Omit<Assignment, '
 };
 
 export const getAssignments = async (): Promise<Assignment[]> => {
-  return firebaseService.getAssignments();
+  try {
+    const firebaseAssignments = await firebaseService.getAssignments();
+    
+    // Supplement with daily assignments for the current user's exam
+    const currentUser = auth.currentUser;
+    let dailyAssignments: Assignment[] = [];
+    
+    if (currentUser) {
+      const profile = await getUserProfile(currentUser.uid);
+      const selectedExam = (profile?.selectedExam || "").toUpperCase();
+      dailyAssignments = getDailyAssignments(selectedExam);
+      
+      // Filter firebase assignments to only show relevant ones for students
+      // (excluding the "useless" ones unless they match the exam or are General)
+      const filteredFirebase = firebaseAssignments.filter(a => {
+        const cat = a.examCategory?.toUpperCase();
+        return cat === selectedExam || cat === "GENERAL";
+      });
+      
+      return [...dailyAssignments, ...filteredFirebase];
+    } else {
+      // For non-logged in or teacher-managed views (like TeacherDashboard which calls this via PlagiarismPage)
+      // Actually, TeacherDashboard calls getAssignmentsByTeacher, but if it calls this, we show all.
+      dailyAssignments = getDailyAssignments("General");
+      return [...dailyAssignments, ...firebaseAssignments];
+    }
+  } catch (error) {
+    console.error("Error in getAssignments wrapper:", error);
+    return [];
+  }
 };
 
 export const getAssignmentById = async (id: string): Promise<Assignment | null> => {
